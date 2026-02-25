@@ -25,6 +25,13 @@ def main():
         help="Random seed for reproducibility",
     )
     parser.add_argument(
+        "--backend",
+        type=str,
+        default="glove",
+        choices=["glove", "openai"],
+        help="Embedding backend: glove (100d, default) or openai (1536d, needs datasets pkg)",
+    )
+    parser.add_argument(
         "--glove-path",
         type=str,
         default=None,
@@ -39,8 +46,8 @@ def main():
     args = parser.parse_args()
 
     try:
-        randomizer = ConceptRandomizer(glove_path=args.glove_path)
-    except FileNotFoundError as e:
+        randomizer = ConceptRandomizer(backend=args.backend, glove_path=args.glove_path)
+    except (FileNotFoundError, ImportError) as e:
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
 

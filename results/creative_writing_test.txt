@@ -1,0 +1,94 @@
+======================================================================
+BASELINE: 'Write a very short story (3-4 sentences) about loss.' x 5 (no seed)
+======================================================================
+
+--- 1 ---
+# The Empty Chair
+
+Maria set the table for two out of habit, then stopped, her hand trembling as she realized there would never be a "two" again. She pulled the extra plate back slowly, the scrape of ceramic against wood the loudest sound in the house. The chair across from her remained empty, as it would for every meal to come. She sat down alone and ate, each bite an act of acceptance she wasn't yet ready for.
+
+--- 2 ---
+# The Empty Chair
+
+Every morning, Margaret set two cups of coffee on the kitchen table—one for her and one for the space where her husband used to sit. She couldn't bring herself to stop, even after six months. One morning, her daughter found her there, both cups untouched and cold, and finally understood that some rituals aren't about denial; they're about love refusing to leave.
+
+--- 3 ---
+# The Empty Chair
+
+Every morning, Maria still set two cups of coffee on the kitchen table before remembering that James wouldn't be coming down the stairs. She'd pour the second cup anyway, watching the steam rise and dissipate into nothing, a small ritual that made his absence feel slightly less absolute. One morning, she didn't set out the second cup, and the silence that followed was so deafening she had to leave the house. By noon, she'd returned and placed it back in its spot, deciding that some losses are too heavy to bear all at once.
+
+--- 4 ---
+# The Empty Chair
+
+Every morning, Margaret set two cups of coffee on the kitchen table—one for her, one for the chair where Tom had sat for forty-three years. Today, she poured only one. The cup sat untouched, growing cold like everything else in the house, a small ritual of acceptance she wasn't quite ready to perform.
+
+--- 5 ---
+# The Empty Chair
+
+After forty-three years of morning coffee together, Sarah set only one cup on the table. She stared at the chair across from her—still slightly askew from where Tom had pushed it back that final morning—and realized that some absences were too large for any room to hold. The coffee grew cold while she sat in the weight of all the conversations they would never have. When she finally stood to leave, she left his chair exactly as it was.
+
+
+======================================================================
+SYSTEM SEED: concept in system message x 5
+======================================================================
+
+--- 1 (seed: minute) ---
+# The Empty Chair
+
+She set the table for two out of habit, her hands moving through the familiar motions before memory caught up with muscle. The second plate sat there for only a moment before she put it back, the small gesture somehow larger than the years that had come before. In the quiet that followed, she realized that grief wasn't measured in grand moments—it lived in these tiny pauses, in the spaces between what was and what would never be again.
+
+--- 2 (seed: pamela) ---
+# The Empty Chair
+
+She set the table for two out of habit, her hands moving through the ritual before her mind caught up—salt, pepper, the good napkins folded just so. The chair across from her remained unset, and she finally sat down alone with her coffee growing cold, understanding that some absences never stop feeling like a mistake. Outside, the world continued its indifferent turning, but in this kitchen, time had simply stopped the day he didn't come home. She pushed the untouched plate away and wept into hands that remembered his warmth but held only air.
+
+--- 3 (seed: tear) ---
+# The Last Letter
+
+She found it in his jacket pocket—the letter he'd meant to send, addressed to her in handwriting that trembled toward the end. Reading his words, she understood he'd been saying goodbye long before his body caught up, each sentence a small rending away of the life they'd planned together. The envelope bore no postage, never stamped, never delivered; instead it had traveled with him to the very last, a message arriving only after it no longer mattered. She folded it carefully and kept it in the drawer beside their wedding photograph, two pieces of paper holding what remained.
+
+--- 4 (seed: rump) ---
+# The Empty Chair
+
+She set the table for two out of habit, her hands moving through the motions before her mind caught up—before she remembered he wouldn't be coming home. The plate slipped from her fingers and shattered across the floor, a sound so loud it filled the whole kitchen. She sat down anyway, in her chair, and looked at his across from her, untouched and waiting like a patient animal. Outside, the world kept turning, indifferent to the particular way her heart had broken.
+
+--- 5 (seed: aquitaine) ---
+# The Last Letter
+
+She found his handwriting on an envelope tucked behind the wine bottles in the cellar—a gift meant for their anniversary, dated for last spring. The ink had faded like everything else: his laughter, the way he hummed while reading, the plans they'd sketched for renovating that old estate in the southwest where vineyards rolled across ancient stone. She held the sealed envelope for a long time, unable to open it, knowing that some words were meant to bridge a distance she could no longer cross.
+
+
+======================================================================
+USER SEED: 'Inspiration word: X' in user message x 5
+======================================================================
+
+--- 1 (seed: budgetary) ---
+# The Empty Envelope
+
+When Marcus's father passed, he inherited nothing but a worn envelope labeled "For Emergency Only"—containing exactly $847 and a note apologizing that it wasn't more. Marcus had spent years angry at his father's modest job and budgetary struggles, never understanding the quiet sacrifices behind every "not this year" and "maybe later." Now, holding those carefully saved bills, he finally saw what he'd lost: not money, but the chance to tell his father that his love had always been enough.
+
+--- 2 (seed: neurosurgery) ---
+# The Last Surgery
+
+Dr. Patel's hands trembled as she scrubbed in for what should have been routine—a tumor removal from her own daughter's brain. Halfway through, the monitors went silent, and no amount of skill or desperation could bring them back to life. She stood over the operating table, scalpel still in hand, realizing that all her years of precision and knowledge meant nothing against the cruelty of chance. Walking out of that surgical suite, she understood that some damage cannot be repaired.
+
+--- 3 (seed: syphilis) ---
+# The Letter
+
+She found the diagnosis in his desk drawer—dated three years before they met—and suddenly understood why he'd always kept her at arm's length, why he'd flinched at her touch during his final weeks. The disease had taken his body long ago; she realized now it had also stolen the life he might have lived openly, the future he'd never let them build together. In losing him, she lost not just the man he was, but the man he'd been too afraid to become. His silence had been its own kind of death, and she grieved for both.
+
+--- 4 (seed: reservoirs) ---
+# The Emptying
+
+My mother kept her love in reservoirs—deep wells I drew from freely as a child, never imagining they could run dry. By the time I understood how much I'd taken, the drought had set in; her mind began forgetting me in pieces, like water disappearing into cracked earth. I visit now and refill what I can with my own words, my own touch, but I know I'm only delaying the inevitable silence. Some debts, I've learned, can never be repaid.
+
+--- 5 (seed: trays) ---
+# The Empty Trays
+
+After her mother passed, Elena couldn't bring herself to use the kitchen—especially not the ceramic trays her mother had hand-painted with such care. They sat stacked in the cupboard, gathering dust like unfinished conversations. One morning, she finally took one down and set it on the table, and for the first time in weeks, she cried not from sadness alone, but from the realization that some people leave behind the most beautiful, ordinary things to remember them by.
+
+
+======================================================================
+SYSTEM SEEDS: minute, pamela, tear, rump, aquitaine
+USER SEEDS:   budgetary, neurosurgery, syphilis, reservoirs, trays
+======================================================================

@@ -1,0 +1,123 @@
+======================================================================
+UNSEEDED: 3 runs of draft -> refine -> refine (no seeds)
+======================================================================
+
+────────────────────────────────────────────────────────────
+Run 1
+────────────────────────────────────────────────────────────
+
+[Draft]
+# The Stranger on the Train
+
+An old woman boarded at the third stop, clutching a worn leather suitcase that seemed heavier than she was. The man across from her noticed she kept glancing at the empty seat beside him, so he moved to give her more room, though the train was nearly empty. She smiled and sat down, then pulled out a faded photograph—a young soldier in uniform—and held it gently in her lap for the rest of the journey. He never asked who it was, and she never offered to explain. When she got off at the final station, he watched her disappear into the crowd and somehow knew he'd witnessed something sacred.
+
+[Revision 1]
+# The Stranger on the Train
+
+An old woman boarded at the third stop and sat directly across from a man reading a newspaper—his newspaper, she realized with a start, because she recognized the headline from 1952. When he lowered it and their eyes met, neither moved; she was staring at her husband, dead for sixty years. He didn't seem to recognize her, but he stood and offered her his seat with the exact gesture she remembered, the slight bow that had made her fall in love with him decades ago. As the train lurched forward, she reached out to touch his hand, but her fingers passed through him like smoke. When she looked up, he was already fading, and she understood: she wasn't on the train at all anymore—she was finally leaving it behind.
+
+[Revision 2]
+# The Stranger on the Train
+
+The woman took the seat across from a man reading a newspaper dated 1952, and when he looked up, she gasped—it was her face staring back at her, older by thirty years. "I've been waiting for you," he said quietly, folding the paper away. "Every day on this train, the same route, the same seat, hoping you'd finally board." She tried to speak but realized she couldn't remember boarding, couldn't remember where she'd come from or where she was going. As the landscape outside began to blur and fade to white, she understood: this wasn't a reunion—it was a choice, and the stranger across from her was the life she'd never lived, the person she could have become if she'd made different decisions. She reached across and took his hand, and together they disappeared into the light.
+
+────────────────────────────────────────────────────────────
+Run 2
+────────────────────────────────────────────────────────────
+
+[Draft]
+# The Stranger on the Train
+
+An old man boarded the 6:15 with a birdcage containing a single, silent canary. I watched him settle into the seat across from me, cradling the cage like it held something precious. When our eyes met, he smiled and said, "She hasn't sung in three years—not since my wife passed." As the train pulled away from the station, he opened the cage door, and I thought he meant to let it go, but instead he simply sat with his hand inside, waiting. By the next stop, a soft, tentative melody filled the car, and the old man's eyes glistened with tears.
+
+[Revision 1]
+# The Stranger on the Train
+
+An old man boarded the 6:15 with a birdcage containing a single, silent canary, and I immediately recognized him from a missing persons poster at the station. He settled across from me and opened the cage door—but instead of letting the bird fly away, he pulled out a rolled piece of paper from inside. "I've been gone for forty years," he whispered, unrolling what looked like an old photograph of himself, young and smiling, standing next to a woman I'd seen in the poster dated 1984. "My wife never stopped looking for me, kept this bird alive all those years waiting for me to come home." The canary suddenly burst into song, and I realized the impossible truth: somehow, impossibly, he had found his way back.
+
+[Revision 2]
+# The Stranger on the Train
+
+An old man boarded the 6:15 with a birdcage containing a single, silent canary, and he sat directly across from me without blinking. "That bird is going to kill someone on this train," he said matter-of-factly, before I could even react. He opened the cage and the canary flew directly to an businessman three rows back, landing on his shoulder—and the man's face went white as he whispered, "Dad?" The old man turned to me with hollow eyes and said, "I've been dead for twenty years. I'm only here to collect what I came back for." As the train entered a tunnel and the lights flickered off, I heard the businessman crying and the canary singing a song that sounded like a funeral dirge, and when the lights returned, both the old man and the bird had vanished.
+
+────────────────────────────────────────────────────────────
+Run 3
+────────────────────────────────────────────────────────────
+
+[Draft]
+# The Stranger
+
+An old woman sat across from Marcus, knitting with practiced efficiency despite the train's sway. She caught him staring and smiled, then pulled a finished scarf from her bag—deep blue, exactly like one he'd lost years ago. "For you," she said simply, pressing it into his hands before stepping off at the next stop. Marcus never saw her face clearly, but he wore that scarf every winter, wondering if she'd somehow known about his loss. Sometimes he imagined she was an angel; mostly he was just grateful.
+
+[Revision 1]
+# The Stranger
+
+An old woman sat across from Marcus, knitting with practiced efficiency despite the train's sway. She caught him staring and smiled, then pulled out a photograph—it was him, age seven, standing beside her in front of a house he'd never seen. "You don't remember me," she said quietly, "but I'm the reason you were never adopted that winter." Before he could speak, she handed him a sealed letter and stepped off at the next stop, vanishing into the crowd. Marcus opened it with trembling hands to find the story of how she'd convinced his caseworker to wait one more month—the month his real parents finally came looking for him.
+
+[Revision 2]
+# The Stranger
+
+An old woman sat across from Marcus, knitting with practiced efficiency despite the train's sway. She caught him staring and smiled, then pulled out a worn photograph—it was him, but older, standing beside her at what looked like his own funeral. "You have three hours," she said calmly, handing him a ticket stub dated tomorrow and a single sentence written on paper: *"Get off at Union Station and turn left instead of right."* Before Marcus could ask anything, she resumed knitting as if the conversation never happened, and when he blinked, her seat was empty. He checked his phone: his doctor had just texted that his test results came back, and he needed to come in immediately.
+
+
+
+======================================================================
+SEEDED: 3 runs of draft -> refine -> refine (fresh seed each turn)
+======================================================================
+
+────────────────────────────────────────────────────────────
+Run 1 — seeds: spilled, fertilization, bohemian
+────────────────────────────────────────────────────────────
+
+[Draft] (seed: spilled)
+# The Spilled Coffee
+
+A woman spilled her coffee across the lap of the man sitting across from her, and they both froze in that awful moment of silence. He grabbed napkins without a word while she stammered apologies, her face burning red, but then he laughed—really laughed—and told her it was the most exciting thing that had happened to him all month. They talked for the next two hours, missing their stops, discovering they both loved the same obscure author and had complicated relationships with their hometowns. When the train finally pulled into the final station, they exchanged numbers, both surprised at how a small accident had shifted something in their ordinary lives. As she left, he was still smiling, the coffee stain on his pants suddenly feeling like the luckiest thing that had ever happened to him.
+
+[Revision 1] (seed: fertilization)
+# The Spilled Coffee
+
+A woman spilled her coffee across the lap of the man sitting across from her, and they both froze—but not because of embarrassment. He pulled out a small vial from his jacket and carefully collected the liquid from his pants into a glass container, explaining in a hushed voice that he was a botanist transporting a rare orchid specimen that required cross-pollination with human saliva enzymes to survive. She thought he was insane until he showed her the wilting flower in his bag, and on impulse, she offered to help him conduct the "fertilization experiment" right there on the train. By the time they arrived at the station, the orchid had begun to bloom, and she had agreed to become his research partner—and possibly something more. Neither of them had planned to meet a soulmate that day, but sometimes the best discoveries happen by accident.
+
+[Revision 2] (seed: bohemian)
+# The Spilled Coffee
+
+A woman spilled her coffee across the lap of the man sitting across from her, and when he looked up, she saw something flicker in his eyes—recognition, as if he'd been waiting for her. He calmly explained that he was a time traveler, and this accident was the third iteration of their meeting; in the first two timelines, she'd spilled tea, then juice, but coffee was the charm. She should have called security, but instead she noticed his bohemian tattoos seemed to shimmer with an otherworldly light, and something deep in her DNA whispered that he was telling the truth. He pulled out a weathered photograph of them together, dated fifty years in the future, and told her they had one choice: stay on this train and spend the rest of their lives together, or get off at the next stop and forget him forever. She took his hand without hesitation, watching the world outside the window begin to glow impossibly bright, and realized the coffee stain spreading across his lap was the exact shade of the sunset she'd always dreamed about but never seen.
+
+────────────────────────────────────────────────────────────
+Run 2 — seeds: kettle, remakes, flake
+────────────────────────────────────────────────────────────
+
+[Draft] (seed: kettle)
+# The Stranger's Kettle
+
+A woman boards the late-night train with nothing but a dented copper kettle clutched to her chest. The man across from her notices she never puts it down, not even when the conductor checks tickets, and he finds himself wondering what it contains. As the train rounds a curve, she finally opens it—releasing the most beautiful, haunting violin music he's ever heard, though there's no violin inside. She closes it again with a mysterious smile and whispers, "My grandmother's dreams. I'm taking them home." When she exits at the next station, he reaches for his own bag, suddenly desperate to find what he's been carrying all these years without knowing.
+
+[Revision 1] (seed: remakes)
+# The Stranger's Kettle
+
+A woman boards the late-night train with a dented copper kettle, and the man across from her can't stop staring—because he recognizes it immediately as his own, the one he lost twenty years ago. When he asks her about it, she laughs and says she bought it at an estate sale that very morning, and when he insists it's his, she opens it to prove him wrong. Inside is a stack of letters in his own handwriting, all addressed to a woman named Sarah, none of them ever sent. With trembling hands, he reads the first one and realizes these are remakes of his life—the version where he was brave enough to confess his love. The woman closes the kettle gently and tells him she's Sarah, and she's been looking for him ever since his mother sold this kettle, hoping someday someone would find these letters and understand: she'd been waiting all along.
+
+[Revision 2] (seed: flake)
+# The Stranger's Kettle
+
+A man boards a train with a copper kettle he doesn't remember buying, and inside finds a single snowflake preserved in ice—impossible, because it's August. A woman sits across from him and casually mentions she's a time traveler, then laughs like it's a joke, but her eyes don't laugh. She tells him that snowflake is from the last snow that will ever fall on Earth, and she's collecting them because people will need proof it was real. When he asks why she's showing him, she says he's the only one who's ever believed her without asking for evidence—and that means in his timeline, he's the one who figures out how to stop it. Before he can respond, she vanishes from her seat like she was never there, but the kettle remains, warm to the touch, and through its copper walls he can see not one snowflake now, but thousands, swirling like a storm frozen in time, and somehow he knows exactly what he has to do.
+
+────────────────────────────────────────────────────────────
+Run 3 — seeds: completes, intercontinental, corn
+────────────────────────────────────────────────────────────
+
+[Draft] (seed: completes)
+# The Final Piece
+
+An elderly woman boards the train with nothing but a worn leather journal, and you notice she sketches passengers obsessively—capturing their faces, their postures, their stories frozen in charcoal. When the train lurches, her journal falls open to reveal hundreds of portraits, each one eerily complete despite the strangers being drawn for mere minutes. As you lean closer, you realize with a chill that every face matches missing persons posters you've seen plastered around town. She glances up, catches your eye, and smiles—then carefully adds one final sketch to her collection. The train pulls into the station as you reach for your phone, unsure if you're about to be her last portrait or her next witness.
+
+[Revision 1] (seed: intercontinental)
+# The Cartographer
+
+An elderly woman boards the intercontinental flight with nothing but a worn leather journal, and you notice she sketches passengers obsessively—but as you peek over her shoulder, you realize these aren't portraits of the people around you. Every page shows detailed maps of cities across continents, marked with dates, coordinates, and cryptic symbols that span decades. When turbulence strikes and her journal falls open, you see your own apartment sketched perfectly, along with notes about your morning routine from three days ago. She retrieves it calmly, meets your terrified gaze, and whispers: "I'm not following you—I've been documenting the people who matter, the ones whose lives intersect with miracles." As she opens to a fresh page and begins drawing, you realize she's sketched you before you were even born, the date matching your birthday exactly. The plane descends into Tokyo as you sit frozen, understanding that you've just met someone who maps fate itself.
+
+[Revision 2] (seed: corn)
+# The Harvest
+
+An elderly woman boards the intercontinental flight clutching a paper bag of dried corn kernels, and you watch, mesmerized, as she places one on each passenger's armrest—silently, methodically, like performing a ritual. When you finally ask what she's doing, she smiles and explains she's collecting their names through the corn; each kernel absorbs a person's true name, the one they were meant to have before the world renamed them. You dismiss her as mad until she hands you a kernel and it burns warm in your palm, and you suddenly *remember*—a name you've always known but never spoken, a self you abandoned years ago. As she continues down the aisle, passengers begin weeping, holding their kernels like holy relics, and you realize she's not harvesting names—she's returning them. The plane lands in Delhi, and you watch her disappear into the terminal, leaving behind a cabin full of strangers who are no longer strangers to themselves. Years later, you still carry that kernel, and sometimes you press it to your lips and whisper the name she gave you back.

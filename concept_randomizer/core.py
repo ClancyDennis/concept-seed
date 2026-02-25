@@ -9,14 +9,19 @@ from .vocabulary import filter_vocabulary
 class ConceptRandomizer:
     """Generate random concepts by sampling directions in embedding space."""
 
-    def __init__(self, glove_path=None):
+    def __init__(self, backend="glove", glove_path=None):
         """Load embeddings and build the filtered vocabulary.
 
         Args:
-            glove_path: path to GloVe text file (uses default if None)
+            backend: "glove" (default, 100d) or "openai" (1536d, requires datasets pkg)
+            glove_path: path to GloVe text file (only used with glove backend)
         """
-        raw_words, raw_vectors = load_glove(glove_path)
-        self.words, self.vectors = filter_vocabulary(raw_words, raw_vectors)
+        if backend == "openai":
+            from .openai_embeddings import load_openai_embeddings
+            self.words, self.vectors = load_openai_embeddings()
+        else:
+            raw_words, raw_vectors = load_glove(glove_path)
+            self.words, self.vectors = filter_vocabulary(raw_words, raw_vectors)
         self.embed_dim = self.vectors.shape[1]
         self.vocab_size = len(self.words)
 
