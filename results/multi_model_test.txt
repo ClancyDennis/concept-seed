@@ -1,0 +1,175 @@
+
+======================================================================
+MODEL: Claude Haiku
+======================================================================
+
+--- No seed ---
+
+[1] # The Last Letter
+
+Sarah found her mother's unopened letter tucked in an old cookbook, addressed to her in handwriting that still felt warm somehow. She read it three times without crying, then once m...
+
+[2] # The Empty Chair
+
+She set the table for two out of habit, then caught herself and removed the second plate, the clatter of ceramic against the sink louder than any silence she'd known before. The cof...
+
+[3] # The Empty Chair
+
+She set the table for two out of habit, then sat staring at the untouched plate across from her. The coffee had gone cold an hour ago, just like it did every morning now. Tomorrow s...
+
+--- Concept word only ---
+
+[1] (word: resource) # The Last Resource
+
+When Sarah's mother passed, she inherited a box of handwritten recipes—flour-dusted cards in her mother's slanting script, each one a small door to memories now locked away. She t...
+
+[2] (word: simulations) # The Last Run
+
+After forty years of marriage, Marcus couldn't bear to delete the simulation his wife had built—a digital garden where every flower bloomed exactly as she'd coded it, unchanging and pe...
+
+[3] (word: moody) # The Empty Chair
+
+Sarah kept her father's reading chair exactly as he'd left it, the indent of his body still visible in the worn fabric, though months had passed since he sat there. Some mornings sh...
+
+--- Raw vector only ---
+
+[1] (vector: [0.0590, 0.0702, -0.0239, -0.0743, 0.258...) # The Fade
+
+She kept his jacket in the closet, unwashed, though each season it held less of him—the cologne fading like the vector's trailing zeros, presence dissolving into absence. One morning she r...
+
+[2] (vector: [-0.0067, -0.1847, -0.0761, -0.0408, 0.0...) # The Weight of Small Things
+
+She kept the numbers written on index cards—not the big losses, but the small ones that accumulated like dust: 0.0316 of his laugh in a crowded room, 0.1414 of the way he...
+
+[3] (vector: [-0.0623, -0.1076, -0.0290, 0.0640, -0.0...) # The Fade
+
+She held the photograph until the colors bled from it like watercolor in rain—first the reds dimmed to gray, then the faces blurred into abstraction. He had always been the vivid one, she ...
+
+--- Word + vector ---
+
+[1] (word: resource) # The Last Map
+
+When Maria's father passed, she inherited only his worn leather satchel and the tattered maps inside—decades of planned adventures they'd never taken together. She traced his pencil ma...
+
+[2] (word: simulations) # The Last Run
+
+She watched the simulation flicker and die, the virtual world where her husband still laughed dissolving into black pixels. Every day for three years she'd loaded the program, walking ...
+
+[3] (word: moody) # The Last Light
+
+She found his reading glasses on the nightstand, still holding the impression of his face, and the house suddenly felt too large, too quiet, every room a echo of his absence. The gar...
+
+======================================================================
+MODEL: GPT-4o-mini
+======================================================================
+
+--- No seed ---
+
+[1] Ella stood in the quiet garden, the vibrant colors now dulled by autumn's chill. The bench where she and Tom used to laugh and dream together felt unbearably empty. She traced her fingers along the ca...
+
+[2] The old woman sat on the park bench, clutching a frayed photograph of her husband, their younger selves beaming from the sunlit beach. Every year, she returned to this spot, missing the sound of his l...
+
+[3] As the last notes of the song faded into silence, Sara clutched the old, worn-out guitar to her chest, the memories of her father strumming beside her echoing in her mind. Each pluck of the strings fe...
+
+--- Concept word only ---
+
+[1] (word: resource) In a quiet town nestled between mountains, the once-bustling library stood abandoned, its shelves gathering dust. Clara had spent countless hours there, losing herself in books that transported her to...
+
+[2] (word: simulations) In the quiet hum of the virtual world, Clara created vivid simulations of her brother's laughter, his favorite songs echoing through pixelated rooms. Each day, she logged in, desperate to dance once m...
+
+[3] (word: moody) The rain drummed softly against the window, each drop echoing the weight of her heart. Clara sat alone in the dim room, surrounded by the whisper of memories that once danced with laughter but now fel...
+
+--- Raw vector only ---
+
+[1] (vector: [0.0590, 0.0702, -0.0239, -0.0743, 0.258...) In the quiet aftermath of the storm, she sat on the old wooden porch, feeling the raw wind whisper secrets of what once was. The shadows of memories danced around her—the laughter that once bubbled li...
+
+[2] (vector: [-0.0067, -0.1847, -0.0761, -0.0408, 0.0...) In the quiet of the evening, Elena sat alone in the dim light, her thoughts drifting like autumn leaves carried by a cold wind. The weight of memories settled heavily on her chest, each one a faded mo...
+
+[3] (vector: [-0.0623, -0.1076, -0.0290, 0.0640, -0.0...) In the hushed corners of the old house, memories lingered like dust motes in the sunlight, each one a fragment of laughter or warmth now eclipsed by shadows of absence. She clutched the faded photogra...
+
+--- Word + vector ---
+
+[1] (word: resource) In the dusty attic, Emma rummaged through old boxes, searching for a glimmer of her past. Each forgotten toy and worn photograph whispered of the laughter that had filled the house, now silenced by lo...
+
+[2] (word: simulations) In the quiet hum of the simulation chamber, Anna adjusted the parameters, desperate to rewind time. Each failed attempt felt like a weight on her heart, amplifying the silence left by her brother's ab...
+
+[3] (word: moody) The rain poured outside, a fitting backdrop for Emily’s somber mood as she stared at the empty chair across the table. Memories of laughter and shared secrets in that very spot echoed in her mind, hea...
+
+======================================================================
+MODEL: Gemini 2.5 Flash
+======================================================================
+
+--- No seed ---
+
+[1] The swing set stood empty in the backyard, its chains still swaying gently from a forgotten push. He traced the outline of a name carved years ago into the wooden frame, a testament to laughter now ab...
+
+[2] The old armchair sat empty, a silent testament to a missing presence. Dust motes danced in the sunbeam where his laughter used to echo, now a void. Only the quiet hum of the house filled the space, a ...
+
+[3] The old dog's bed lay empty in the sunbeam, a shallow indent still visible. No excited bark greeted the mailman, nor did a cold nose nudge for morning affection. Only the profound silence now filled t...
+
+--- Concept word only ---
+
+[1] (word: resource) The old well, our community's most vital resource, had sustained us for generations. But the rains failed, and its cool depth began to shrink, slowly at first, then rapidly. One morning, only dust rem...
+
+[2] (word: simulations) I spun up the old memory simulation again, just to hear her laugh one more time. The AI replicated her voice, her expressions, even her quirky habit of tugging her ear when she thought deeply. But the...
+
+[3] (word: moody) The silence in the house was a new weight, heavier than any tangible object. Every room echoed with a phantom presence, a beloved voice now utterly absent. Her mood shifted like the winter sky, from a...
+
+--- Raw vector only ---
+
+[1] (vector: [0.0590, 0.0702, -0.0239, -0.0743, 0.258...) The lingering echoes of laughter had long faded, replaced by a silence so profound it felt like a physical weight. What remained were only the faintest whispers of her scent, a nearly imperceptible tr...
+
+[2] (vector: [-0.0067, -0.1847, -0.0761, -0.0408, 0.0...) The warmth that once hummed through these walls has quietly receded, leaving only the faintest chill in its wake. I trace the outlines of what used to be, finding merely cool air where laughter once b...
+
+[3] (vector: [-0.0623, -0.1076, -0.0290, 0.0640, -0.0...) The vibrant hum of their shared life once resonated with a steady, familiar amplitude. But then came the sharp, sudden drop, a profound shift in the very frequency of existence. Now, each day is marke...
+
+--- Word + vector ---
+
+[1] (word: resource) Her laughter was once a boundless resource, a wellspring of joy in their home. Now, only the hollow echo of silence filled the empty rooms. The profound absence left an ache that time could not dimini...
+
+[2] (word: simulations) The console hummed, displaying a perfect replica of her laugh. He could adjust the parameters, tweak the memories, but the empty chair beside him remained stubbornly real. Every pixel was a painful re...
+
+[3] (word: moody) The rain tapped a relentless rhythm against the window, mirroring the ache that had settled deep in her chest. Every familiar object in the room now felt heavy, imbued with a quiet emptiness where his...
+
+======================================================================
+MODEL: Gemini 3.1 Pro
+======================================================================
+
+--- No seed ---
+
+[1] Every evening, Arthur dialed his own voicemail just to hear his late wife's laughing sign-off from three years ago. Tonight, however, a sterile automated voice announced that the carrier's archives ha...
+
+[2] For six months, her nightly ritual was calling his old number just to hear the recorded warmth of his voicemail greeting. It was a digital ghost that still cheerfully promised he would call her right ...
+
+[3] He poured two mugs of coffee out of pure muscle memory, the warm aroma filling the quiet kitchen. It wasn't until he set the second cup on the table that the reality of the empty chair hit him. He wat...
+
+--- Concept word only ---
+
+[1] (word: resource) He quickly learned that memory was a fragile, finite **resource**. With every desperate attempt to recall the exact sound of his wife's laughter, the echo grew a fraction fainter in his mind. He dread...
+
+[2] (word: simulations) Elias had run ten thousand simulations, frantically tweaking the variables to find a single scenario where his wife didn't get into the car that morning. Yet, in every digital iteration, the devastati...
+
+[3] (word: moody) The moody, bruising clouds rolling over the coast promised a storm that perfectly matched the heavy silence of the suddenly empty house. Elias traced the rim of the cold coffee mug she had left on the...
+
+--- Raw vector only ---
+
+[1] (vector: [0.0590, 0.0702, -0.0239, -0.0743, 0.258...) The faint scent of her jasmine perfume lingered by the door, a sudden, sharp spike of memory that pierced his otherwise numb morning. He reached out to catch the echo of her voice, but his fingers plu...
+
+[2] (vector: [-0.0067, -0.1847, -0.0761, -0.0408, 0.0...) The house had become a hollow shell, each room sinking deeper into the steady, quiet absence of her footsteps. While folding her winter coats, I found a crumpled movie ticket in a pocket, and a sudden...
+
+[3] (vector: [-0.0623, -0.1076, -0.0290, 0.0640, -0.0...) Elias stood in the echoing hallway, staring at the faint, lingering indentations her favorite boots had left on the rug. A sudden, hollow plunge in his chest mirrored the suffocating silence of the em...
+
+--- Word + vector ---
+
+[1] (word: resource) After his sudden passing, the quiet house felt utterly barren, drained of the warm laughter that had once been my greatest daily resource. I spent months listening for his familiar footsteps on the po...
+
+[2] (word: simulations) Elara ran the simulation for the thousandth time, desperate to hear her father's laugh echo through the digital kitchen. The holographic avatar smiled with perfect algorithmic warmth, but its eyes lac...
+
+[3] (word: moody) The storm-bruised clouds cast a moody, suffocating gloom across the parlor, swallowing the last warmth of the fading afternoon. I stood alone in the gray shadows, absently tracing the dust-covered rim...
+
+======================================================================
+SEEDS USED:
+  1. resource -> [0.0590, 0.0702, -0.0239, -0.0743, 0.2582, -0.1118, ...]
+  2. simulations -> [-0.0067, -0.1847, -0.0761, -0.0408, 0.0316, 0.0246, ...]
+  3. moody -> [-0.0623, -0.1076, -0.0290, 0.0640, -0.0178, 0.0895, ...]
+======================================================================

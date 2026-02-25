@@ -58,7 +58,19 @@ Multi-step seeding was the strongest result. The revision seed didn't just edit 
 
 The seeds don't change what gets cited. They change how the argument is framed. Framing is where most academic writing is weakest, and it's where LLMs are most likely to collapse to a template.
 
-All scripts and raw outputs are in `examples/` and `results/`.
+## Does it work across models?
+
+We tested across six models from three vendors: Claude Haiku 4.5, Claude Sonnet 4.6, GPT-4o-mini, GPT-5.2, Gemini 2.5 Flash, and Gemini 3.1 Pro.
+
+The same seed words steer all six models in the same direction. "Simulations" produced a dead loved one recreated in software across every model. "Resource" produced resource-depletion framings everywhere. "Moody" brought rain and storms to all six.
+
+Without seeds, models converge on the same defaults independently. Both Claude Sonnet 4.6 and GPT-5.2 defaulted to a "saved voicemail of a dead person" story when asked about loss, 3/3 runs each. With seeds ("cartels," "punishes," "thong"), every run was structurally different.
+
+We also tested whether you can skip the word lookup and just pass the raw embedding vector as a seed. You can't. Models treated the numbers as decoration or tried to weave them in as metaphor ("a near-zero tremor and then dipped hard, like a hand hesitating on a doorknob"). The output stayed generic. Sonnet 4.6 tried hardest, titling stories after the vector pattern, but converged on the same "What Remains" structure 2/3 times. GPT-5.2 narrated the numbers but didn't let them change the actual story.
+
+The word is the seed. The vector is just the mechanism for picking a random word. You need the lookup step.
+
+All scripts and raw outputs are in `examples/` and `results/`. There's also a [paper draft](paper/paper.md).
 
 ## Setup
 
@@ -131,7 +143,11 @@ concept_randomizer/
 │   ├── joke_generator.py           # Naive vs seeded joke comparison
 │   ├── creative_writing_test.py    # Seed placement: system vs user message
 │   ├── refinement_test.py          # Multi-turn seeded revision
-│   └── scientific_writing_test.py  # Academic writing with Opus
+│   ├── scientific_writing_test.py  # Academic writing with Opus
+│   ├── multi_model_test.py         # Cross-model + vector vs word test (6 models)
+│   └── paper_writer.py             # 3-model collaborative paper writing
+├── paper/
+│   └── paper.md                    # Paper draft (written by the tool itself)
 ├── results/                        # Raw experiment outputs
 ├── scripts/
 │   └── download_glove.sh
